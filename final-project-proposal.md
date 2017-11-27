@@ -4,6 +4,9 @@ For this to work I will need to further explore and learn how to use 3d models a
 
 > I'D LOVE TO HEAR A LITTLE MORE ON THE CONCEPT IN REGARDS TO YOUR CHOICE OF DISPLAY AND INTERACTIVITY. FOR EXAMPLE: IF KINECT WILL BE TRACKING THE PRESENCE AND GESTURES OF USERS AND CONVERTING THIS DATA TO INTERACT WITH 3D SHAPES, WHAT ARE SOME OF THE OBJECTIVES CONCEPTUALLY FOR MAKING SOMETHING THAT GIVES PEOPLE THIS ABILITY? 
 
+>REVISIONS 11/26/17
+I'm interested in using a Kinect to scan objects for use as digital models in this final. The interaction will be that the model, which will be a portrait, will follow someone as they move across the space in front of the tablet on which it will be displayed. Like a painting in a haunted mansion, that follows you as you walk by. This could be done by blob detection and assigning the 3d model's rotation to mimick the co-ordinates that are inputed from the blob detection.
+
 Timeline:
 
 Week 1: research 3d libraries and functionality in processing.
