@@ -1,5 +1,7 @@
-[Photos of skanect scanning process]
 
-[photos of process]
 
-[notes]
+
+![](https://github.com/gumpbubba/languages_samwarga/blob/master/final_documentation_samwarga/12617_a.png?raw=true)
+
+![](https://github.com/gumpbubba/languages_samwarga/blob/master/final_documentation_samwarga/12617.JPG?raw=true)
+
