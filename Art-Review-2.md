@@ -1,0 +1,8 @@
+Review, Art and China after 1989: Theater of the World
+
+
+The Guggenheim currenly has on exhibition throughout its entire museum a show called "Art and China after 1989: Theater of the World." There is a huge range of mediums on display: sculpture, video installation, painting, and written work. There are over 70 artists who contributed piece. 
+
+One piece that struck me was Huang Yong Ping's piece, "Theater of the World." The piece, in its current state of display, is a huge wire cage that spans over a smaller tortoise shaped wooden enclosure. In this, was supposed to occur a planned performance in which lizards, animals, and insects would be left to crawl and fight and digest. However, many animal rights activists were perturbed by the idea of this performance and petitioned to block its enactment. It is important to note here that "Theater of The World" was created in 1993 and the performance has occurred in other countries in Asia and Europe. The piece draws inspiration from philosopher Thomas Hobbe's conception of life as "nasty, brutish, and short" the animals and insects that are placed inside the cage represent a cynical perspective of humanity. Chinese Art, for the most part, contains dark undertones - reflective of the harsh realities of strict authoritarianism and censorship that have been present in China since it became a Communist State. There are, however, moments of calm and positivity at certain moments throughout the show - such as towards the end of the exhibit when a display of a mock birds nest (the olympic stadium from 2008). 
+
+The show is an impressive survey of art from China over the last 20 years and anyone who gets a chance should visit the Guggenheim and experience it for themselves.
